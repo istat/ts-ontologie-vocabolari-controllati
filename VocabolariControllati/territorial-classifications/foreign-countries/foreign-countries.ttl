@@ -71,6 +71,34 @@
     dct:description "The Simple Knowledge Organization System (SKOS) is a common data model for sharing and linking knowledge organization systems via the Web" .
 
 
+<https://w3id.org/italia/data/distribution/foreign-countries_RDF_Turtle>
+  a dcatapit:Distribution  ;
+  dct:title "Distribuzione RDF/Turtle del Vocabolario Controllato dei Paesi Esteri"@it , "RDF/Turtle distribution of the Countries controlled vocabulary"@en ;
+  dct:description "Questa è la distribuzione RDF/Turtle del dataset Linked Open Data del Vocabolario Controllato dei Paesi Esteri"@it , "This is the distribution in RDF/Turtle of the Linked Open Dataset of the Countries controlled vocabulary"@en ;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+  dct:license <https://w3id.org/italia/controlled-vocabulary/licences/A21_CCBY40> ;
+  dcat:downloadURL <https://raw.githubusercontent.com/istat/ts-ontologie-vocabolari-controllati/main/VocabolariControllati/territorial-classifications/foreign-countries/foreign-countries.ttl>;
+  dcat:accessURL <https://github.com/istat/ts-ontologie-vocabolari-controllati/tree/main/VocabolariControllati/territorial-classifications/foreign-countries> .
+ 
+ 
+<https://w3id.org/italia/data/distribution/foreign-countries_CSV>
+  a dcatapit:Distribution  ;
+  dct:title "Distribuzione CSV del Vocabolario Controllato dei Paesi Esteri"@it , "CSV distribution of the Countries controlled vocabulary"@en ;
+  dct:description "Questa è la distribuzione CSV del dataset Linked Open Data del Vocabolario Controllato dei Paesi Esteri"@it , "This is the distribution in CSV of the Linked Open Dataset of the Countries controlled vocabulary"@en ;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+  dct:license <https://w3id.org/italia/controlled-vocabulary/licences/A21_CCBY40> ;
+  dcat:downloadURL <https://raw.githubusercontent.com/istat/ts-ontologie-vocabolari-controllati/main/VocabolariControllati/territorial-classifications/foreign-countries/foreign-countries.csv>;
+  dcat:accessURL <https://github.com/istat/ts-ontologie-vocabolari-controllati/tree/main/VocabolariControllati/territorial-classifications/foreign-countries> .
+  
+
+<https://w3id.org/italia/data/distribution/foreign-countries_XLSX>
+  a dcatapit:Distribution  ;
+  dct:title "Distribuzione XLSX del Vocabolario Controllato dei Paesi Esteri"@it , "XLSX distribution of the Countries controlled vocabulary"@en ;
+  dct:description "Questa è la distribuzione XLSX del dataset Linked Open Data del Vocabolario Controllato dei Paesi Esteri"@it , "This is the distribution in XLSX of the Linked Open Dataset of the Countries controlled vocabulary"@en ;
+  dct:format <http://publications.europa.eu/resource/authority/file-type/XLSX> ;
+  dct:license <https://w3id.org/italia/controlled-vocabulary/licences/A21_CCBY40> ;
+  dcat:downloadURL <https://raw.githubusercontent.com/istat/ts-ontologie-vocabolari-controllati/main/VocabolariControllati/territorial-classifications/foreign-countries/foreign-countries.xlsx>;
+  dcat:accessURL <https://github.com/istat/ts-ontologie-vocabolari-controllati/tree/main/VocabolariControllati/territorial-classifications/foreign-countries> .
 
 #################################################################
 #    fine 
@@ -8290,10 +8318,8 @@
   skos:notation "856";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/21>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/XC>,   
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/856>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/239>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/856>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/2>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/239>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/239> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/XC>
@@ -8306,11 +8332,6 @@
   l0:identifier "856";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/239>
-  a :Identifier;
-  l0:identifier "239";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/882>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -8320,11 +8341,9 @@
   skos:inScheme <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
   skos:notation "882";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/21>;
-  :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/239>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/XL>,
+  :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/XL>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/882>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/2>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/239>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/239> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/XL>
@@ -8349,10 +8368,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/581>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/UM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/UMI>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/901>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/536>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/901>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/536>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/536> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/UM>
@@ -8370,11 +8387,6 @@
   l0:identifier "901";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/536>
-  a :Identifier;
-  l0:identifier "536";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/902>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -8387,10 +8399,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/540>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z716>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/NC>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/NCL>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/902>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/902>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z716> a :Identifier;
@@ -8412,11 +8422,6 @@
   l0:identifier "902";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>
-  a :Identifier;
-  l0:identifier "215";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/904>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -8427,12 +8432,10 @@
   skos:notation "904";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/663>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/MF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/MAF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/904>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/MF>
@@ -8460,12 +8463,10 @@
   skos:notation "906";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/652>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/BL>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/BLM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/906>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/BL>
@@ -8495,10 +8496,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/060>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z400>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/BM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/BMU>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/908>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/908>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z400> a :Identifier;
@@ -8520,11 +8519,6 @@
   l0:identifier "908";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>
-  a :Identifier;
-  l0:identifier "219";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/909>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -8537,10 +8531,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/184>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z703>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/CK>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/COK>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/909>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/719>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/909>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/719>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/719> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z703> a :Identifier;
@@ -8562,11 +8554,6 @@
   l0:identifier "909";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/719>
-  a :Identifier;
-  l0:identifier "719";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/910>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -8577,12 +8564,10 @@
   skos:notation "910";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/13>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/292>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z113>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GI>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/GIB>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/910>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z113> a :Identifier;
@@ -8614,12 +8599,10 @@
   skos:notation "911";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/136>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z530>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/KY>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/CYM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/911>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z530> a :Identifier;
@@ -8651,12 +8634,10 @@
   skos:notation "914";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/312>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z508>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GP>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/GLP>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/914>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z508> a :Identifier;
@@ -8688,12 +8669,10 @@
   skos:notation "915";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/474>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z513>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/MQ>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/MTQ>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/915>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z513> a :Identifier;
@@ -8725,12 +8704,10 @@
   skos:notation "917";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/660>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z529>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/AI>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/AIA>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/917>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z529> a :Identifier;
@@ -8762,12 +8739,10 @@
   skos:notation "919";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/630>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/536>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z518>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/PR>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/PRI>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/919>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/536>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/536> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z518> a :Identifier;
@@ -8799,12 +8774,10 @@
   skos:notation "920";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/258>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z723>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/PF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/PYF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/920>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z723> a :Identifier;
@@ -8838,10 +8811,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/234>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z108>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/FO>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/FRO>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/924>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/212>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/924>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/212>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/212> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z108> a :Identifier;
@@ -8863,11 +8834,6 @@
   l0:identifier "924";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/212>
-  a :Identifier;
-  l0:identifier "212";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/925>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -8878,12 +8844,10 @@
   skos:notation "925";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/13>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/832>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/JE>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/JEY>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/925>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/JE>
@@ -8913,10 +8877,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/533>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/AW>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/ABW>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/926>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/232>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/926>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/232>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/232> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/AW>
@@ -8934,11 +8896,6 @@
   l0:identifier "926";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/232>
-  a :Identifier;
-  l0:identifier "232";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/928>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -8949,12 +8906,10 @@
   skos:notation "928";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/534>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/232>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/SX>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/SXM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/928>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/232>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/232> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/SX>
@@ -8982,12 +8937,10 @@
   skos:notation "929";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/23>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/638>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z324>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/RE>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/REU>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/929>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/2>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z324> a :Identifier;
@@ -9019,12 +8972,10 @@
   skos:notation "934";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/41>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/304>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/212>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z402>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GL>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/GRL>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/934>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/212>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/212> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z402> a :Identifier;
@@ -9056,12 +9007,10 @@
   skos:notation "935";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/535>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/232>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/BQ>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/BES>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/935>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/232>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/232> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/BQ>
@@ -9089,12 +9038,10 @@
   skos:notation "937";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/316>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/536>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z706>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GU>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/GUM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/937>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/536>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/536> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z706> a :Identifier;
@@ -9125,10 +9072,8 @@
   skos:inScheme <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
   skos:notation "939";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/13>;
-  :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/939>;
+  :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/939>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/939>
@@ -9146,12 +9091,10 @@
   skos:notation "940";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/13>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/831>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GG>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/GGY>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/940>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GG>
@@ -9179,12 +9122,10 @@
   skos:notation "944";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/254>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z607>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/GUF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/944>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z607> a :Identifier;
@@ -9218,10 +9159,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/334>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/HM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/HMD>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/945>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/701>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/945>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/701>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/701> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/HM>
@@ -9239,11 +9178,6 @@
   l0:identifier "945";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/701>
-  a :Identifier;
-  l0:identifier "701";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/947>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -9256,10 +9190,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/344>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z221>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/HK>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/HKG>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/947>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/314>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/947>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/3>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/314>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/314> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z221> a :Identifier;
@@ -9281,11 +9213,6 @@
   l0:identifier "947";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/314>
-  a :Identifier;
-  l0:identifier "314";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/948>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -9296,12 +9223,10 @@
   skos:notation "948";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/51>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/162>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/701>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z702>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/CX>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/CXR>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/948>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/701>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/701> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z702> a :Identifier;
@@ -9335,10 +9260,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/248>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/AX>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/ALA>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/952>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/214>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/952>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/214>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/214> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/AX>
@@ -9356,11 +9279,6 @@
   l0:identifier "952";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/214>
-  a :Identifier;
-  l0:identifier "214";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/956>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -9371,12 +9289,10 @@
   skos:notation "956";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/33>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/446>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/314>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z231>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/MO>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/MAC>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/956>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/3>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/314>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/314> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z231> a :Identifier;
@@ -9408,12 +9324,10 @@
   skos:notation "958";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/238>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z609>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/FK>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/FLK>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/958>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z609> a :Identifier;
@@ -9445,12 +9359,10 @@
   skos:notation "959";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/13>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/833>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z122>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/IM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/IMN>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/959>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z122> a :Identifier;
@@ -9482,12 +9394,10 @@
   skos:notation "960";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/580>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/536>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z710>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/MP>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/MNP>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/960>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/536>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/536> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z710> a :Identifier;
@@ -9519,12 +9429,10 @@
   skos:notation "962";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/23>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/175>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z360>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/YT>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/MYT>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/962>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/2>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z360> a :Identifier;
@@ -9556,12 +9464,10 @@
   skos:notation "964";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/500>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z531>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/MS>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/MSR>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/964>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z531> a :Identifier;
@@ -9593,12 +9499,10 @@
   skos:notation "965";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/51>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/570>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/719>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z714>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/NU>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/NIU>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/965>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/719>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/719> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z714> a :Identifier;
@@ -9630,12 +9534,10 @@
   skos:notation "966";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/531>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/232>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/CW>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/CUW>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/966>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/232>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/232> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/CW>
@@ -9663,12 +9565,10 @@
   skos:notation "967";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/51>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/574>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/701>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z715>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/NF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/NFK>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/967>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/701>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/701> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z715> a :Identifier;
@@ -9700,12 +9600,10 @@
   skos:notation "972";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/612>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z722>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/PN>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/PCN>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/972>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z722> a :Identifier;
@@ -9737,12 +9635,10 @@
   skos:notation "975";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/51>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/166>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/701>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z212>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/CC>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/CCK>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/975>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/701>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/701> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z212> a :Identifier;
@@ -9774,12 +9670,10 @@
   skos:notation "976";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/23>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/086>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/IO>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/IOT>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/976>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/2>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/IO>
@@ -9807,12 +9701,10 @@
   skos:notation "979";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/239>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GS>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/SGS>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/979>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/GS>
@@ -9840,12 +9732,10 @@
   skos:notation "980";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/41>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/666>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z403>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/PM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/SPM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/980>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z403> a :Identifier;
@@ -9877,12 +9767,10 @@
   skos:notation "982";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/016>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/536>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z725>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/AS>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/ASM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/982>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/536>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/536> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z725> a :Identifier;
@@ -9914,12 +9802,10 @@
   skos:notation "983";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/24>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/654>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z340>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/SH>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/SHN>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/983>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/2>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z340> a :Identifier;
@@ -9953,10 +9839,8 @@
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/074>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/BV>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/BVT>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/984>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/231>;
+    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/984>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/231>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/231> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/BV>
@@ -9974,11 +9858,6 @@
   l0:identifier "984";
   :identifierType "Codice ISTAT numerico" .
 
-<https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/231>
-  a :Identifier;
-  l0:identifier "231";
-  :identifierType "Codice Istat dello Stato (tre caratteri, formato numerico) che estende la sua sovranità sul Territorio" .
-
 <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/territories/987>
   a skos:Concept, :Feature, :AdminUnitComponent, :Territory;
   skos:topConceptOf <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries>;
@@ -9989,12 +9868,10 @@
   skos:notation "987";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/13>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/744>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/231>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/SJ>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/SJM>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/987>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/1>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/231>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/231> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/SJ>
@@ -10022,12 +9899,10 @@
   skos:notation "988";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/260>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/TF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/ATF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/988>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/TF>
@@ -10055,12 +9930,10 @@
   skos:notation "990";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/51>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/772>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/719>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z727>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/TK>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/TKL>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/990>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/719>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/719> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z727> a :Identifier;
@@ -10092,12 +9965,10 @@
   skos:notation "992";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/796>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z519>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/TC>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/TCA>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/992>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z519> a :Identifier;
@@ -10129,12 +10000,10 @@
   skos:notation "994";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/092>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/219>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z525>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/VG>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/VGB>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/994>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/219>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/219> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z525> a :Identifier;
@@ -10166,12 +10035,10 @@
   skos:notation "995";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/42>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/850>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/536>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z520>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/VI>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/VIR>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/995>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/4>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/536>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/536> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z520> a :Identifier;
@@ -10203,12 +10070,10 @@
   skos:notation "997";
   :isInTerritorialArea <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/subcontinental-areas/52>;
   :hasIdentifier <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/unsd_m49-code/876>,
-    <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-parent-code/215>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z729>, <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa2-code/WF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/iso_3166_alfa3-code/WLF>,
     <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/numeric-istat-code/997>;
   :territoryIsInContinent <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/continents/5>;
-  :hasSovereignState <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/states/215>;
   skos:related <https://w3id.org/italia/controlled-vocabulary/territorial-classifications/foreign-countries/countries/215> .
 
 <https://w3id.org/italia/data/identifiers/foreign-countries-identifiers/countries/at-code/Z729> a :Identifier;
